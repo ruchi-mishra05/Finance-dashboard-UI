@@ -33,7 +33,7 @@ export default function Transaction() {
   };
 
   return (
-    <div className="bg-white p-4 mt-7 rounded shadow w-[1450px] h-[180px]">
+    <div className="bg-white p-4 mt-7 rounded shadow w-[1450px] h-[450px]">
       <div className="grid gap-2">
         <input
           name="category"
